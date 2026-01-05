@@ -3,7 +3,7 @@ import { MissingParamError } from '../errors/missing-param-error'
 
 describe('SignUp Controller', () => {
   test('Should return 400 if no name is provided', () => {
-    const sut = new SignUpController()
+    const sut = new SignUpController() // Instanciando a classe SignUpController (superclasse)
     const httpRequest = {
       body: {
         email: 'any_email',

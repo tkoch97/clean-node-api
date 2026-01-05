@@ -6,7 +6,7 @@ import { badRequest } from '../helpers/http-helper'
 // usar quando não houver necessidade de métodos abstratos e a classe puder ser instanciada.
 export class SignUpController {
   handle (httpRequest: HttpRequest): HttpResponse {
-    const requiredFields = ['name', 'email']
+    const requiredFields = ['name', 'email', 'password']
 
     for (const field of requiredFields) {
       if (!httpRequest.body[field]) {

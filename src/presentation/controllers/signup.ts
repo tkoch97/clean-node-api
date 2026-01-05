@@ -1,10 +1,11 @@
 import { type HttpResponse, type HttpRequest } from '../protocols/http'
 import { MissingParamError } from '../errors/missing-param-error'
 import { badRequest } from '../helpers/http-helper'
+import { type Controller } from '../protocols/controller'
 
 // Superclasse (Classe Comum): Uma classe normal, que pode ser instanciada e herdada por outras classes.
 // usar quando não houver necessidade de métodos abstratos e a classe puder ser instanciada.
-export class SignUpController {
+export class SignUpController implements Controller {
   handle (httpRequest: HttpRequest): HttpResponse {
     const requiredFields = ['name', 'email', 'password', 'passwordConfirmation']
 

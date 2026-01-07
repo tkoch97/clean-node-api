@@ -1,8 +1,6 @@
-import { type HttpResponse, type HttpRequest } from '../protocols/http'
+import { type HttpResponse, type HttpRequest, type Controller, type EmailValidator } from '../protocols'
 import { MissingParamError, InvalidParamError } from '../errors/'
 import { badRequest, serverError } from '../helpers/http-helper'
-import { type Controller } from '../protocols/controller'
-import { type EmailValidator } from '../protocols/email-validator'
 
 // Superclasse (Classe Comum): Uma classe normal, que pode ser instanciada e herdada por outras classes.
 // usar quando não houver necessidade de métodos abstratos e a classe puder ser instanciada.
